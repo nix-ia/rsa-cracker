@@ -1,0 +1,2 @@
+# No external dependencies — uses Python standard library only (math, random, argparse)
+# Python >= 3.10 required (for tuple[int, int] type hints without 'from __future__ import annotations')
